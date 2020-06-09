@@ -15,8 +15,11 @@ git rm -rf .
 Commit the changes to create the empty branch
 git commit --allow-empty -m "root commit"
 git push origin gh-pages
+mkdir -p docs/build
 touch .nojekyll
+touch docs/build/.nojekyll
 git add .nojekyll
+git add docs/build/.nojekyll
 git commit -m "added .nojekyll"
 
 
