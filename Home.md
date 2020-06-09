@@ -30,4 +30,9 @@ git commit -m "added .nojekyll"
 ad redirect index at root to point to the docs/build subdir
 <meta http-equiv="refresh" content="0; url=https://repo.github.io/folder/index.html">
 
+Add a deploy key 
+https://github.com/settings/tokens
+and create new secrect DEPLOY_TOKEN, copy above token value into new secret 
+
+
 
