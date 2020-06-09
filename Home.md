@@ -1,8 +1,11 @@
-Welcome to the cmascience wiki!
+# Welcome to the cmascience wiki!
 
-Steps to rebuild the project and repo (replicability)
+***
 
-Enabling use of github pages to host documentation
+
+## Steps to rebuild the project and repo (replicability)
+
+### Enabling use of github pages to host documentation
 
 Assuming the project has already been checked out locally
 
