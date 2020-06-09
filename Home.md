@@ -6,8 +6,10 @@ Enabling use of github pages to host documentation
 
 Assuming the project has already been checked out locally
 
-
+```console
 git checkout --orphan gh-pages
+```
+
 check if any files are present in the new branch (present from previous checked out branch)
 ll
 remove any files
