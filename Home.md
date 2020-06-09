@@ -27,6 +27,7 @@ git add .nojekyll
 git add docs/build/.nojekyll
 git commit -m "added .nojekyll"
 
-
+ad redirect index at root to point to the docs/build subdir
+<meta http-equiv="refresh" content="0; url=https://repo.github.io/folder/index.html">
 
 
