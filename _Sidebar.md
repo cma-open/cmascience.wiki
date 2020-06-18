@@ -1,43 +1,38 @@
+# Overview
 
-Setting up a new project repo
+  [Running the system](Running-the-system)
 
-
-
-## Steps to rebuild the project and repo (replicability)
-
-### Enabling use of github pages to host documentation
-
-Assuming the project has already been checked out locally
-
-```console
-git checkout --orphan gh-pages
-```
-
-check if any files are present in the new branch (present from previous checked out branch)
-```console
-ll
-remove any files
-git rm -rf .
-```
-
-Commit the changes to create the empty branch
-``` console
-git commit --allow-empty -m "root commit"
-git push origin gh-pages
-mkdir -p docs/build
-touch .nojekyll
-touch docs/build/.nojekyll
-git add .nojekyll
-git add docs/build/.nojekyll
-git commit -m "added .nojekyll"
-```
+  [Notebook examples](Notebook-examples)	
 
 
-Add redirect index at root to point to the docs/build subdir
-<meta http-equiv="refresh" content="0; url=https://repo.github.io/folder/index.html">
-Replace the nam eof the repo
+# Project management
+
+  [Project overview and requirements](Project-overview-and-requirements)
+
+  [Scope and components](Scope-and-components)
 
 
-Add a deploy key 
-https://github.com/settings/tokens
-and create new secrect DEPLOY_TOKEN, copy above token value into new secret 
+# Developer's guide
+  
+  [Setting up PyCharm](Setting-up-PyCharm)
+
+  [Branch development process](Branch-development-process)
+
+  [Building the system](Building-the-system)
+
+  [Building a new project repo[(Building-a-new-project-repo)
+
+  [Code review and pull requests](Code-review-and-pull-requests)
+
+  [Output data copying and archiving](Output-data-copying-and-archiving)
+
+  [Creating a release](Creating-a-release)
+
+# Testing	
+
+ [Test plan](Test-plan)	
+
+ [Local tests](Local-tests)
+
+ [Remote tests](Remote tests)
+
