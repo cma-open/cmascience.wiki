@@ -20,7 +20,7 @@
 
   [Building the system](Building-the-system)
 
-  [Building a new project repo[(Building-a-new-project-repo)
+  [Building a new project repo](Building-a-new-project-repo)
 
   [Code review and pull requests](Code-review-and-pull-requests)
 
@@ -30,9 +30,9 @@
 
 # Testing	
 
- [Test plan](Test-plan)	
+  [Test plan](Test-plan)	
 
- [Local tests](Local-tests)
+  [Local tests](Local-tests)
 
- [Remote tests](Remote tests)
+  [Remote tests](Remote tests)
 
