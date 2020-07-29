@@ -13,6 +13,8 @@
 
 
 # Developer's guide
+
+  [Development setup](Development-setup)
   
   [Setting up PyCharm](Setting-up-PyCharm)
 
