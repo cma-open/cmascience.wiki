@@ -28,6 +28,8 @@
 
   [Output data copying and archiving](Output-data-copying-and-archiving)
 
+  [Automated workflows](Automated-workflows)
+
   [Creating a release](Creating-a-release)
 
 # Testing	
