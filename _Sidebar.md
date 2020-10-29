@@ -11,6 +11,8 @@
 
   [Scope and components](Scope-and-components)
 
+  [Naming packages and datasets](Naming-packages-and-datasets)
+
 
 # Developer's guide
 
