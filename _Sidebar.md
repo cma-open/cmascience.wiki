@@ -9,6 +9,8 @@
 
   [Project overview and requirements](Project-overview-and-requirements)
 
+  [Software requirements](Software-requirements)
+
   [Scope and components](Scope-and-components)
 
   [Naming packages and datasets](Naming-packages-and-datasets)
