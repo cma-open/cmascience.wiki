@@ -11,6 +11,8 @@
 
   [Software requirements](Software-requirements)
 
+  [Software requirements (guidance)](Software-requirements-(guidance))
+
   [Scope and components](Scope-and-components)
 
   [Naming packages and datasets](Naming-packages-and-datasets)
