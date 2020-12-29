@@ -5,4 +5,4 @@ If using PyCharm for development
 - file , settings, project interpretor
 - add an existing conda env
 - navigate to correct dir, e.g.
-- /home/h02/jwinn/miniconda3/envs/cmascience-env/bin/python
+- ~/miniconda3/envs/cmascience-env/bin/python
