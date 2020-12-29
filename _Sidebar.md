@@ -1,8 +1,6 @@
 
 # Project management
 
-  [Software requirements](Software-requirements)
-
   [Software requirements (guidance)](Software-requirements-(guidance))
 
   [Scope and components](Scope-and-components)
@@ -12,9 +10,7 @@
 
 # Developer's guide
 
-  [Development setup](Development-setup)
-  
-  [Setting up PyCharm](Setting-up-PyCharm)
+ 
 
   [Branch development process](Branch-development-process)
 
