@@ -10,27 +10,15 @@
 
 # Developer's guide
 
- 
-
-  [Branch development process](Branch-development-process)
-
-  [Building the system](Building-the-system)
 
   [Building a new project repo](Building-a-new-project-repo)
 
-  [Code review and pull requests](Code-review-and-pull-requests)
-
   [Output data copying and archiving](Output-data-copying-and-archiving)
 
-  [Automated workflows](Automated-workflows)
-
-  [Creating a release](Creating-a-release)
 
 # Testing	
 
   [Test plan](Test-plan)	
-
-  [Local tests](Local-tests)
 
   [Remote tests](Remote-tests)
 
