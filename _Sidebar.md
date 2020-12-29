@@ -1,13 +1,5 @@
-# Overview
-
-  [Running the system](Running-the-system)
-
-  [Notebook examples](Notebook-examples)	
-
 
 # Project management
-
-  [Project overview and requirements](Project-overview-and-requirements)
 
   [Software requirements](Software-requirements)
 
